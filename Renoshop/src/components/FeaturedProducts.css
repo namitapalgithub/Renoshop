@@ -1,0 +1,268 @@
+.featured-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.featured-subtitle {
+  font-size: 1.3rem;
+  color: #6c757d;
+  font-family: "Dancing Script", cursive;
+}
+
+/* =========================
+   CATEGORY FILTER
+========================= */
+
+.category-filter {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.category-btn {
+  border: 2px solid #212529;
+  background: transparent;
+  color: #212529;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+  background: #212529;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.category-btn.active {
+  background: #212529;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.product-count {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #6c757d;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* =========================
+   PRODUCT CARD
+========================= */
+
+.product-card {
+  position: relative;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+.product-image-wrapper {
+  overflow: hidden;
+  height: 280px;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.08);
+}
+
+.product-content {
+  padding: 1rem;
+}
+
+.product-brand {
+  color: #888;
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+  text-transform: uppercase;
+}
+
+.product-name {
+  font-size: 1rem;
+  font-weight: 600;
+  min-height: 48px;
+  margin-bottom: 0.8rem;
+}
+
+/* =========================
+   RATING
+========================= */
+
+.product-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 0.8rem;
+}
+
+.star-filled {
+  color: #ffc107;
+}
+
+.star-empty {
+  color: #d1d1d1;
+}
+
+.review-count {
+  margin-left: 6px;
+  color: #777;
+  font-size: 0.85rem;
+}
+
+/* =========================
+   PRICE
+========================= */
+
+.product-price {
+  margin-bottom: 0.8rem;
+}
+
+.current-price {
+  color: #dc3545;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.old-price {
+  margin-left: 10px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* =========================
+   STOCK
+========================= */
+
+.stock-text {
+  color: #28a745;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   ADD TO CART BUTTON
+========================= */
+
+.add-cart-btn {
+  width: 100%;
+  border: none;
+  background: #212529;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.add-cart-btn:hover {
+  background: #000;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   BADGES
+========================= */
+
+.product-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #dc3545;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  z-index: 2;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #28a745;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  z-index: 2;
+}
+
+/* =========================
+   WISHLIST BUTTON
+========================= */
+
+.wishlist-btn {
+  position: absolute;
+  top: 50px;
+  right: 12px;
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: white;
+  color: #dc3545;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  z-index: 2;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.wishlist-btn:hover {
+  transform: scale(1.1);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .featured-title {
+    font-size: 1.7rem;
+  }
+
+  .featured-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .product-image-wrapper {
+    height: 240px;
+  }
+
+  .category-filter {
+    gap: 8px;
+  }
+
+  .category-btn {
+    padding: 7px 16px;
+    font-size: 0.85rem;
+  }
+}

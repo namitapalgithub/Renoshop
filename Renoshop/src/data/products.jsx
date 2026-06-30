@@ -1,0 +1,88 @@
+const products = [
+  {
+    id: 1,
+    name: "Cruise Dual Analog",
+    brand: "Fossil",
+    category: "Watches",
+    price: 250,
+    oldPrice: 300,
+    rating: 4,
+    reviews: 124,
+    stock: 15,
+    badge: "Best Seller",
+    image:
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+  },
+  {
+    id: 2,
+    name: "Leather Jacket",
+    brand: "Zara",
+    category: "Men",
+    price: 320,
+    oldPrice: 400,
+    rating: 5,
+    reviews: 89,
+    stock: 8,
+    badge: "Trending",
+    image:
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600",
+  },
+  {
+    id: 3,
+    name: "Hand Bag",
+    brand: "Gucci",
+    category: "Women",
+    price: 180,
+    oldPrice: 220,
+    rating: 3,
+    reviews: 45,
+    stock: 20,
+    badge: "Sale",
+    image:
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600",
+  },
+  {
+    id: 4,
+    name: "Kids Sneakers",
+    brand: "Nike",
+    category: "Kids",
+    price: 450,
+    oldPrice: 550,
+    rating: 5,
+    reviews: 201,
+    stock: 12,
+    badge: "Premium",
+    image:
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+  },
+  {
+    id: 5,
+    name: "Gold Necklace",
+    brand: "Tanishq",
+    category: "Jewellery",
+    price: 299,
+    oldPrice: 349,
+    rating: 4,
+    reviews: 67,
+    stock: 10,
+    badge: "Hot",
+    image:
+      "https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600",
+  },
+  {
+    id: 6,
+    name: "Leather Belt",
+    brand: "Levis",
+    category: "Accessories",
+    price: 99,
+    oldPrice: 149,
+    rating: 4,
+    reviews: 32,
+    stock: 25,
+    badge: "New",
+    image:
+      "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=600",
+  },
+];
+
+export default products;
